@@ -1,0 +1,2 @@
+/* Force Tailwind utilities to override Ant Design */
+@import "tailwindcss" important;
